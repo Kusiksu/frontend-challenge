@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кошачий пинтерест</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav">
+      <button class="nav-btn active" data-tab="all">Все котики</button>
+      <button class="nav-btn" data-tab="favorites">Любимые котики</button>
+    </nav>
+  </header>
+
+  <main class="main">
+    <div class="grid" id="catGrid"></div>
+    <p class="empty-msg" id="emptyMsg">Здесь пока нет любимых котиков 🐱</p>
+    <div class="loading" id="loading">... загружаем еще котиков ...</div>
+    <div id="sentinel"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
